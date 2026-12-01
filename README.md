@@ -1,6 +1,6 @@
 # Hi, I'm Eunice 👋
 
-I'm a journalism student at NTU's Wee Kim Wee School of Communication and Information (WKWSCI). I report stories with data, photographs and interactive pages, and I publish the code and data behind them.
+I'm a journalism student at NTU's Wee Kim Wee School of Communication and Information (WKWSCI), with an interest in finance and business journalism. I report stories with data, photographs and interactive pages, and I publish the code and data behind them.
 
 ## Stories
 
@@ -14,3 +14,7 @@ I'm a journalism student at NTU's Wee Kim Wee School of Communication and Inform
 - **Reporting:** interviews, field tests, photojournalism
 - **Data:** Python (pandas, SciPy), Jupyter, spreadsheets
 - **Web:** HTML, CSS, JavaScript, SVG graphics and scrollytelling
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/eunice-chin-ee-teng)
