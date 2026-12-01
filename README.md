@@ -33,7 +33,7 @@ I'm a journalism student at NTU's Wee Kim Wee School of Communication and Inform
 
 ## What I work with
 
-| | |
+| Area | Skills and tools |
 | --- | --- |
 | **Reporting** | Interviews · field tests · features · photojournalism |
 | **Data** | Python (pandas, SciPy, matplotlib) · Jupyter · spreadsheets |
