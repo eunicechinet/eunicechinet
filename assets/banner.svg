@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Eunice Chin. Journalist: finance and business, human-interest features, data and visual stories.">
+  <rect width="1200" height="300" rx="14" fill="#f4efe3"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#2a2620" stroke-opacity=".12"/>
+  <!-- column rules, like a broadsheet -->
+  <line x1="64" y1="62" x2="1136" y2="62" stroke="#2a2620" stroke-width="2"/>
+  <line x1="64" y1="68" x2="1136" y2="68" stroke="#2a2620" stroke-width=".8"/>
+  <text x="64" y="50" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3.5" fill="#6b6357">JOURNALIST · NTU WEE KIM WEE SCHOOL OF COMMUNICATION AND INFORMATION</text>
+  <text x="62" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="88" fill="#2a2620">Eunice Chin</text>
+  <text x="64" y="222" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" fill="#2a2620" fill-opacity=".82">Finance and business · Human-interest features · Data and visual stories</text>
+  <line x1="64" y1="252" x2="1136" y2="252" stroke="#2a2620" stroke-opacity=".25"/>
+  <!-- a small sprig of osmanthus -->
+  <g transform="translate(1040 150)">
+    <path d="M-70 70 C-30 30 0 0 40 -60" fill="none" stroke="#6b5a3a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-30 32 C-62 18 -78 -6 -74 -28 C-48 -22 -32 0 -30 32Z" fill="#5e7a4f"/>
+    <path d="M10 -12 C34 -30 60 -30 76 -16 C56 2 30 6 10 -12Z" fill="#6f8a5c"/>
+    <path d="M18 -26 C-6 -46 -10 -70 2 -88 C22 -70 26 -48 18 -26Z" fill="#5e7a4f"/>
+    <g fill="#e09a2a">
+      <circle cx="40" cy="-60" r="7"/><circle cx="54" cy="-68" r="6"/><circle cx="46" cy="-78" r="6.5"/><circle cx="30" cy="-72" r="5.5"/>
+      <circle cx="-6" cy="12" r="6"/><circle cx="6" cy="4" r="5.5"/><circle cx="-2" cy="-4" r="5"/>
+      <circle cx="-44" cy="48" r="5.5"/><circle cx="-34" cy="56" r="5"/>
+    </g>
+    <g fill="#b86a12"><circle cx="40" cy="-60" r="2"/><circle cx="54" cy="-68" r="1.8"/><circle cx="46" cy="-78" r="1.8"/><circle cx="-6" cy="12" r="1.8"/></g>
+  </g>
+</svg>
